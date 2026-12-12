@@ -1,5 +1,8 @@
 # 🧠 Smart AI Spell Corrector (Flask + NLP + Norvig)
 
+**Live demo:** https://nlp-smart-ai-spell-corrector.onrender.com (free Render plan, so the first load can take about a minute)
+
+
 A web-based AI spell corrector built with **Flask** that uses **Norvig’s probabilistic language model**, **phonetic similarity**, and a **large English corpus** to intelligently detect and fix spelling errors — including scientific and pronunciation-based typos like:
 
 > “photosinthesis → photosynthesis”
